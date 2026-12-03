@@ -63,7 +63,7 @@ I'm a second-year Computer Engineering student at **Trinity College of Engineeri
 | Project | Overview | Technologies |
 | :--- | :--- | :--- |
 | **[🌱 CleanStreet](https://github.com/dvijdhake01/CleanStreet)** | A civic-tech team project for reporting waste in Pune. Includes photo-based complaints, GPS mapping, tracking and configurable email notifications. | React, TypeScript, Express, SQLite, Leaflet |
-| **[🗣️ AI Language Tutor](https://github.com/dvijdhake01/Language-learner)** | A language-learning app with interactive lessons, quizzes, speech processing and optional AI-generated stories. | React, JavaScript, Express, Google Cloud Speech APIs |
+| **[🗣️ AI Language Tutor](https://github.com/dvijdhake01/AI-Language-Tutor)** | A language-learning app with interactive lessons, quizzes, speech processing and optional AI-generated stories. | React, JavaScript, Express, Google Cloud Speech APIs |
 | **[🎵 Music Playlist Manager](https://github.com/dvijdhake01/Music-Playlist-Manager)** | An educational web simulator that visualizes doubly linked list operations through a music playlist, with C programming documentation. | React, TypeScript, Vite, C concepts |
 
 [![Explore repositories](https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvijdhake01?tab=repositories)
@@ -102,7 +102,7 @@ These are hands-on learning achievements, not claims of professional Google Clou
 
 [![CleanStreet stars](https://img.shields.io/github/stars/dvijdhake01/CleanStreet?style=flat-square&label=CleanStreet%20stars&color=4285F4)](https://github.com/dvijdhake01/CleanStreet/stargazers)
 [![Playlist Manager stars](https://img.shields.io/github/stars/dvijdhake01/Music-Playlist-Manager?style=flat-square&label=Playlist%20Manager%20stars&color=4285F4)](https://github.com/dvijdhake01/Music-Playlist-Manager/stargazers)
-[![Language Tutor stars](https://img.shields.io/github/stars/dvijdhake01/Language-learner?style=flat-square&label=Language%20Tutor%20stars&color=4285F4)](https://github.com/dvijdhake01/Language-learner/stargazers)
+[![Language Tutor stars](https://img.shields.io/github/stars/dvijdhake01/AI-Language-Tutor?style=flat-square&label=Language%20Tutor%20stars&color=4285F4)](https://github.com/dvijdhake01/AI-Language-Tutor/stargazers)
 
 <a href="https://github.com/dvijdhake01">
   <img width="95%" alt="GitHub contribution overview" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dvijdhake01&amp;theme=github_dark" />
