@@ -2,15 +2,20 @@
 
 # Hi there, I'm Dvij Dhake 👋
 
-### Computer Engineering Student | Full-Stack Development · Cloud Engineering · AI
+### Computer Engineering Student | Full Stack · Cloud · AI
 
-Building practical applications, exploring cloud infrastructure, and learning one project at a time.
+Building practical applications, exploring cloud infrastructure, and turning ideas into real-world digital experiences.
 
-📍 Pune, India
+📍 Pune, Maharashtra, India
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://developer-portfolio-delta-gules.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-dvijdhake01-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvijdhake01)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dvij%20Dhake-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dvijdhake01/)
-[![Google Skills](https://img.shields.io/badge/Google%20Skills-View%20My%20Badges-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/d3f76464-624f-49cb-9af1-096fed7d2ba1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dvij_Dhake-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dvijdhake01/)
+[![Google Skills](https://img.shields.io/badge/Google_Skills-My_Achievements-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/d3f76464-624f-49cb-9af1-096fed7d2ba1)
+
+![Profile Views](https://komarev.com/ghpvc/?username=dvijdhake01&color=6366f1&style=flat-square&label=Profile+Views)
+
+**Open to Internship Opportunities | Hackathons | Collaborations**
 
 </div>
 
@@ -18,83 +23,113 @@ Building practical applications, exploring cloud infrastructure, and learning on
 
 ## 🚀 About Me
 
-I'm a second-year Computer Engineering student at **Trinity College of Engineering and Research, Pune**, interested in full-stack development, cloud computing, and AI-powered applications.
+I'm a second-year Computer Engineering student at **Trinity College of Engineering and Research, Pune**, passionate about Full Stack Development, Cloud Computing and Artificial Intelligence.
 
-I enjoy turning classroom concepts into practical projects and strengthening my skills through hands-on Google Cloud labs.
+I enjoy transforming classroom concepts into practical applications and strengthening my technical knowledge through hands-on projects and Google Cloud labs.
 
-- 🌐 Building web applications with React, TypeScript, Node.js and Express.
-- ☁️ Exploring Google Cloud, infrastructure as code, and cloud-native application deployment.
-- 🧠 Learning data structures, algorithms, and AI API integration.
-- ⚙️ Developing my understanding of CI/CD, cloud security, and DevOps practices.
-- 🚀 Deploying web applications using Vercel and Render.
-- 🤝 Interested in hackathons, open-source collaboration, and software engineering internships.
+- 🎓 Pursuing Computer Engineering.
+- 🌐 Building modern, responsive web applications.
+- ☁️ Exploring Google Cloud and cloud-native architecture.
+- 🤖 Working with AI-powered applications and API integrations.
+- 📚 Learning Data Structures and Algorithms using C and C++.
+- ⚙️ Exploring DevOps, Terraform, Kubernetes and CI/CD.
+- 🚀 Deploying applications using Vercel and Render.
+- 🤝 Open to internships, hackathons and collaborative projects.
 
 ---
 
-## 🌐 Live Projects
+## 🌐 My Developer Portfolio
 
 <div align="center">
 
-[![CleanStreet](https://img.shields.io/badge/🌱_CleanStreet-Live_Demo-22C55E?style=for-the-badge&logo=render&logoColor=white)](https://cleanstreet-z6t6.onrender.com/)
+[![Portfolio](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://developer-portfolio-delta-gules.vercel.app/)
 
-[![Music Playlist Manager](https://img.shields.io/badge/🎵_Music_Playlist_Manager-Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://music-playlist-manager-eight.vercel.app/)
+**A dedicated space showcasing my projects, skills, achievements and developer journey.**
 
 </div>
 
-| Project | Hosting Platform | Status | Website |
-| :--- | :--- | :--- | :--- |
-| 🌱 CleanStreet | Render | 🟢 Deployed | [Visit Website](https://cleanstreet-z6t6.onrender.com/) |
-| 🎵 Music Playlist Manager | Vercel | 🟢 Deployed | [Visit Website](https://music-playlist-manager-eight.vercel.app/) |
-| 🗣️ AI Language Tutor | Planned | 🟡 Deployment Pending | Coming Soon |
+### Portfolio Highlights
 
-> **Note:** CleanStreet runs in educational demo mode. Complaints are not intended to be forwarded to municipal authorities. The Render free instance may take longer to respond after inactivity, and stored data is temporary.
+- Premium responsive user interface.
+- Dark and light themes.
+- Interactive project showcases.
+- Dynamic GitHub statistics.
+- Google Cloud achievement dashboard.
+- Categorized technical skills.
+- Learning journey timeline.
+- Professional social and contact links.
+
+**Built with:** React, TypeScript, Vite, Tailwind CSS, Framer Motion and Lucide React.
+
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvijdhake01/Developer-Portfolio)
+[![Live Website](https://img.shields.io/badge/Live_Website-22C55E?style=for-the-badge&logo=vercel&logoColor=white)](https://developer-portfolio-delta-gules.vercel.app/)
+
+---
+
+## 🌍 Live Projects
+
+| Project | Hosting Platform | Status | Live Website |
+| :--- | :--- | :--- | :--- |
+| 👨‍💻 Developer Portfolio | Vercel | 🟢 Deployed | [Visit Portfolio](https://developer-portfolio-delta-gules.vercel.app/) |
+| 🌱 CleanStreet | Render | 🟢 Demo | [Live Demo](https://cleanstreet-z6t6.onrender.com/) |
+| 🎵 Music Playlist Manager | Vercel | 🟢 Deployed | [Live Demo](https://music-playlist-manager-eight.vercel.app/) |
+| 🗣️ AI Language Tutor | Vercel + Render | 🟢 Limited Demo | [Live Demo](https://ai-language-tutor-sepia.vercel.app/) |
+
+> Render-hosted services may take longer to respond after inactivity. CleanStreet and AI Language Tutor are educational demonstrations with certain production features restricted.
 
 ---
 
 ## 💻 Tech Stack
 
-*Technologies used in projects, coursework, or hands-on learning.*
+*Technologies used in projects, coursework and hands-on learning.*
 
 ### Programming Languages
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 
 ### Frontend Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
 
 ### Backend & Databases
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-20232A?style=flat-square&logo=express&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
-### Cloud, AI & DevOps
+### Cloud Computing & DevOps
 
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Cloud Run](https://img.shields.io/badge/Cloud%20Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Cloud Run](https://img.shields.io/badge/Cloud_Run-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 
-### Deployment & Development Tools
+### Artificial Intelligence
 
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Google AI Studio](https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+
+### Development & Deployment Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
 ---
 
@@ -102,20 +137,26 @@ I enjoy turning classroom concepts into practical projects and strengthening my 
 
 ### 🌱 CleanStreet — Smart Waste Reporting Platform
 
-A full-stack civic-tech team project developed for a Community Engagement Project on waste management and cleanliness in Pune.
+A full-stack civic technology team project developed as part of a Community Engagement Project on waste management and cleanliness in Pune.
 
-The platform allows citizens to report waste using photographs, GPS coordinates and interactive maps, with configurable municipal email notifications.
+CleanStreet enables photo-based waste reporting with GPS coordinates, interactive maps and configurable municipal notifications.
 
 **Key Features:**
 
 - Photo-based waste reporting.
-- GPS location detection.
+- Automatic GPS location detection.
 - Interactive OpenStreetMap integration.
-- Complaint tracking and administration.
-- Automated email notification support.
+- Complaint tracking and management.
+- Administrative dashboard.
+- SQLite database.
+- Automated municipal email notification support.
 - Demo and live operating modes.
 
-**Tech Stack:** React, TypeScript, Tailwind CSS, Node.js, Express, SQLite, Leaflet, OpenStreetMap.
+**Tech Stack:** React, TypeScript, Tailwind CSS, Node.js, Express, SQLite, Leaflet and OpenStreetMap.
+
+**Deployment:** Render
+
+> The public deployment runs in educational demo mode with temporary storage. It is not intended for real municipal complaint reporting.
 
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvijdhake01/CleanStreet)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-22C55E?style=for-the-badge&logo=render&logoColor=white)](https://cleanstreet-z6t6.onrender.com/)
@@ -125,20 +166,23 @@ The platform allows citizens to report waste using photographs, GPS coordinates 
 
 ### 🎵 Music Playlist Manager — Doubly Linked List
 
-An interactive educational web application that demonstrates doubly linked list operations through a music playlist simulator.
+An interactive educational application demonstrating doubly linked list operations through a music playlist management simulator.
 
-Developed as an academic Data Structures mini-project, combining theoretical concepts with interactive visualization.
+Developed as an academic Data Structures mini-project that combines theoretical concepts with interactive web visualization.
 
 **Key Features:**
 
 - Add and remove songs.
 - Next and previous song navigation.
 - Interactive doubly linked list visualization.
-- Simulated music playback controls.
-- Data structure concepts and C programming documentation.
+- Node and pointer representation.
+- Simulated music playback.
+- C programming documentation.
 - Algorithm and complexity explanations.
 
-**Tech Stack:** React, TypeScript, Tailwind CSS, Vite, C Programming Concepts, Data Structures.
+**Tech Stack:** React, TypeScript, Tailwind CSS, Vite, C Programming Concepts and Data Structures.
+
+**Deployment:** Vercel
 
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvijdhake01/Music-Playlist-Manager)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-22C55E?style=for-the-badge&logo=vercel&logoColor=white)](https://music-playlist-manager-eight.vercel.app/)
@@ -148,32 +192,63 @@ Developed as an academic Data Structures mini-project, combining theoretical con
 
 ### 🗣️ AI Language Tutor
 
-A full-stack language-learning application combining interactive lessons, cloud speech services and optional generative AI.
-
-The application supports English, Spanish, French and German through translation quizzes, speech practice, adaptive difficulty and AI-assisted storytelling.
+A full-stack multilingual learning application combining interactive lessons, translation quizzes, adaptive difficulty, cloud speech services and optional generative AI integration.
 
 **Key Features:**
 
-- Multilingual learning lessons.
+- English, Spanish, French and German language support.
+- Interactive learning lessons.
+- Translation quizzes.
+- Adaptive difficulty.
+- Levenshtein distance-based text similarity scoring.
 - Google Cloud Speech-to-Text integration.
 - Google Cloud Text-to-Speech integration.
-- Text similarity scoring using Levenshtein distance.
-- Adaptive difficulty levels.
-- Interactive translation quizzes.
 - Optional AI-generated stories.
 - Browser-based progress tracking.
 
-**Tech Stack:** React, JavaScript, Node.js, Express, Google Cloud Speech APIs, OpenAI API.
+**Tech Stack:** React, JavaScript, Node.js, Express, Google Cloud Speech APIs and OpenAI API.
+
+**Deployment:** Vercel (Frontend) + Render (Backend)
+
+> The public demo supports bundled lessons, quizzes and template-based stories. Paid speech and generative AI features require additional secure API configuration.
 
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvijdhake01/AI-Language-Tutor)
-![Deployment](https://img.shields.io/badge/Deployment-Coming_Soon-orange?style=for-the-badge)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-22C55E?style=for-the-badge&logo=vercel&logoColor=white)](https://ai-language-tutor-sepia.vercel.app/)
 ![Stars](https://img.shields.io/github/stars/dvijdhake01/AI-Language-Tutor?style=for-the-badge&color=yellow)
+
+---
+
+### 👨‍💻 Personal Developer Portfolio
+
+A modern, responsive personal portfolio showcasing my technical skills, projects, Google Cloud achievements and learning journey.
+
+**Key Features:**
+
+- Premium dark and light themes.
+- Responsive bento grid layouts.
+- Animated hero section.
+- Interactive skills dashboard.
+- Project filtering and case study modals.
+- Google Cloud achievement showcase.
+- Dynamic GitHub statistics.
+- Professional contact section.
+- SEO and accessibility features.
+
+**Tech Stack:** React, TypeScript, Vite, Tailwind CSS, Framer Motion and Lucide React.
+
+**Development Tools:** Claude Code, VS Code and GitHub.
+
+**Deployment:** Vercel
+
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvijdhake01/Developer-Portfolio)
+[![Live Website](https://img.shields.io/badge/Live_Website-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://developer-portfolio-delta-gules.vercel.app/)
+![Stars](https://img.shields.io/github/stars/dvijdhake01/Developer-Portfolio?style=for-the-badge&color=yellow)
 
 ---
 
 <div align="center">
 
-[![Explore repositories](https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvijdhake01?tab=repositories)
+[![Explore Repositories](https://img.shields.io/badge/Explore_All_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvijdhake01?tab=repositories)
 
 </div>
 
@@ -183,17 +258,17 @@ The application supports English, Spanish, French and German through translation
 
 <div align="center">
 
-[![Google Cloud Arcade](https://img.shields.io/badge/Google%20Cloud%20Arcade-Third%20Milestone-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/d3f76464-624f-49cb-9af1-096fed7d2ba1)
+[![Google Cloud Arcade](https://img.shields.io/badge/Google_Cloud_Arcade-Third_Milestone-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/d3f76464-624f-49cb-9af1-096fed7d2ba1)
 
-[![Google Skills](https://img.shields.io/badge/Google%20Skills-Earned%20Badges-34A853?style=for-the-badge&logo=google&logoColor=white)](https://www.skills.google/public_profiles/d3f76464-624f-49cb-9af1-096fed7d2ba1)
+[![Google Skills](https://img.shields.io/badge/Google_Skills-Earned_Badges-34A853?style=for-the-badge&logo=google&logoColor=white)](https://www.skills.google/public_profiles/d3f76464-624f-49cb-9af1-096fed7d2ba1)
 
 </div>
 
-I reached the **third milestone of the Google Cloud Arcade program** and have completed hands-on learning activities covering cloud infrastructure, application deployment, data engineering, artificial intelligence and cloud security.
+Reached the **third milestone of the Google Cloud Arcade program**, with hands-on learning across cloud infrastructure, serverless computing, data engineering, DevOps, artificial intelligence and cloud security.
 
 ### 🎖️ Selected Google Cloud Skill Badges
 
-| Domain | Google Skills Badge |
+| Domain | Earned Skill Badge |
 | :--- | :--- |
 | 🏗️ Infrastructure as Code | Build Infrastructure with Terraform on Google Cloud |
 | ☸️ Containers | Deploy Kubernetes Applications on Google Cloud |
@@ -208,9 +283,11 @@ I reached the **third milestone of the Google Cloud Arcade program** and have co
 
 - Compute Engine
 - Cloud Run
-- Kubernetes Engine
+- Google Kubernetes Engine
 - BigQuery
 - Cloud Storage
+- Cloud SQL
+- Bigtable
 - Identity and Access Management (IAM)
 - Terraform and Infrastructure as Code
 - Cloud Build and Cloud Deploy
@@ -219,11 +296,11 @@ I reached the **third milestone of the Google Cloud Arcade program** and have co
 
 <div align="center">
 
-[![View Google Skills Profile](https://img.shields.io/badge/View_All_Google_Cloud_Badges-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/d3f76464-624f-49cb-9af1-096fed7d2ba1)
+[![View Achievements](https://img.shields.io/badge/View_All_My_Google_Cloud_Achievements-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/d3f76464-624f-49cb-9af1-096fed7d2ba1)
 
 </div>
 
-*These are hands-on learning achievements and skill badges, not professional Google Cloud certifications.*
+*These are earned skill badges and hands-on learning achievements, not professional Google Cloud certifications.*
 
 ---
 
@@ -231,9 +308,8 @@ I reached the **third milestone of the Google Cloud Arcade program** and have co
 
 <div align="center">
 
-[![CleanStreet stars](https://img.shields.io/github/stars/dvijdhake01/CleanStreet?style=flat-square&label=CleanStreet%20stars&color=4285F4)](https://github.com/dvijdhake01/CleanStreet/stargazers)
-[![Playlist Manager stars](https://img.shields.io/github/stars/dvijdhake01/Music-Playlist-Manager?style=flat-square&label=Playlist%20Manager%20stars&color=4285F4)](https://github.com/dvijdhake01/Music-Playlist-Manager/stargazers)
-[![Language Tutor stars](https://img.shields.io/github/stars/dvijdhake01/AI-Language-Tutor?style=flat-square&label=Language%20Tutor%20stars&color=4285F4)](https://github.com/dvijdhake01/AI-Language-Tutor/stargazers)
+![Followers](https://img.shields.io/github/followers/dvijdhake01?style=for-the-badge&logo=github&label=Followers&color=6366F1)
+![Total Stars](https://img.shields.io/github/stars/dvijdhake01?style=for-the-badge&logo=github&label=Total_Stars&color=yellow)
 
 <a href="https://github.com/dvijdhake01">
   <img width="95%" alt="GitHub contribution overview" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dvijdhake01&amp;theme=github_dark" />
@@ -246,11 +322,7 @@ I reached the **third milestone of the Google Cloud Arcade program** and have co
   <img width="46%" alt="Repository languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dvijdhake01&amp;theme=github_dark" />
 </a>
 
-[View Contribution Activity](https://github.com/dvijdhake01) · [Browse Repositories](https://github.com/dvijdhake01?tab=repositories)
-
 </div>
-
-<!-- Stats cards are generated by https://github.com/vn7n24fzkq/github-profile-summary-cards and depend on its hosted service. Repository language statistics do not measure skill proficiency. -->
 
 ---
 
@@ -266,39 +338,44 @@ I reached the **third milestone of the Google Cloud Arcade program** and have co
 
 ## 🌱 Currently Learning
 
-- 🌐 Full-stack development and scalable web applications.
-- ☁️ Google Cloud Platform and cloud-native architecture.
-- ⚙️ DevOps, Terraform, Kubernetes and CI/CD pipelines.
-- 🤖 Artificial Intelligence and AI-powered automation.
-- 📚 Data Structures and Algorithms using C and C++.
-- 🔐 Application security and secure API integration.
-- 🚀 Production deployment and application monitoring.
+- 🌐 Advanced Full Stack Development
+- ☁️ Google Cloud Architecture
+- 🏗️ Infrastructure as Code with Terraform
+- ☸️ Kubernetes and Containerization
+- ⚙️ DevOps and CI/CD Pipelines
+- 🤖 Artificial Intelligence and Automation
+- 📚 Data Structures and Algorithms
+- 🔐 Application Security
+- 🚀 Production Deployment and Monitoring
 
 ---
 
-## 🎯 Current Goals
+## 🎯 My Development Roadmap
 
 - [x] Build practical full-stack applications.
 - [x] Create a professional GitHub profile.
+- [x] Reach the third Google Cloud Arcade milestone.
 - [x] Deploy Music Playlist Manager on Vercel.
 - [x] Deploy CleanStreet on Render.
-- [ ] Deploy AI Language Tutor.
-- [ ] Build a personal developer portfolio website.
+- [x] Deploy AI Language Tutor using Vercel and Render.
+- [x] Build a personal developer portfolio.
+- [x] Deploy my portfolio on Vercel.
 - [ ] Create a dedicated Google Cloud project repository.
+- [ ] Implement automated testing and CI/CD.
 - [ ] Contribute to open-source projects.
-- [ ] Implement automated testing and CI/CD pipelines.
 - [ ] Participate in hackathons and developer communities.
 - [ ] Secure a software engineering or cloud engineering internship.
+- [ ] Pursue professional cloud certifications.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm interested in collaborating on projects involving web development, cloud technology, civic-tech and applied artificial intelligence.
-
-I'm always open to learning opportunities, hackathons, developer communities and internships.
+I'm open to internship opportunities, hackathons, collaborative projects and developer communities.
 
 <div align="center">
+
+[![Portfolio](https://img.shields.io/badge/My_Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://developer-portfolio-delta-gules.vercel.app/)
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dvijdhake01/)
 
