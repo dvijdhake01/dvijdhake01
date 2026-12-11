@@ -8,7 +8,7 @@ Building practical applications, exploring cloud infrastructure, and turning ide
 
 📍 Pune, Maharashtra, India
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://developer-portfolio-delta-gules.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-6366F1?style=for-the-badge&logo=githubpages&logoColor=white)](https://dvijdhake01.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-dvijdhake01-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvijdhake01)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dvij_Dhake-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dvijdhake01/)
 [![Google Skills](https://img.shields.io/badge/Google_Skills-My_Achievements-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/d3f76464-624f-49cb-9af1-096fed7d2ba1)
@@ -42,7 +42,7 @@ I enjoy transforming classroom concepts into practical applications and strength
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://developer-portfolio-delta-gules.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-6366F1?style=for-the-badge&logo=githubpages&logoColor=white)](https://dvijdhake01.github.io/)
 
 **A dedicated space showcasing my projects, skills, achievements and developer journey.**
 
@@ -50,19 +50,23 @@ I enjoy transforming classroom concepts into practical applications and strength
 
 ### Portfolio Highlights
 
-- Premium responsive user interface.
-- Dark and light themes.
-- Interactive project showcases.
-- Dynamic GitHub statistics.
-- Google Cloud achievement dashboard.
-- Categorized technical skills.
-- Learning journey timeline.
-- Professional social and contact links.
+- Premium editorial, handcrafted creative design.
+- Warm light and deep charcoal dark themes (saved preference; light by default).
+- Project case-study cards with honest screenshots and expandable details.
+- Filterable learning journey timeline.
+- Categorized digital toolbox with brand-coloured technology icons.
+- Google Cloud Arcade Milestone 3 badge showcase.
+- Live public GitHub data — repositories, search, filters and recent public activity.
+- GitHub Actions CI/CD deployment to GitHub Pages.
+- Accessible keyboard navigation and reduced-motion support.
 
 **Built with:** React, TypeScript, Vite, Tailwind CSS, Framer Motion and Lucide React.
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvijdhake01/Developer-Portfolio)
-[![Live Website](https://img.shields.io/badge/Live_Website-22C55E?style=for-the-badge&logo=vercel&logoColor=white)](https://developer-portfolio-delta-gules.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvijdhake01/dvijdhake01.github.io)
+[![Live Website](https://img.shields.io/badge/Live_Website-22C55E?style=for-the-badge&logo=githubpages&logoColor=white)](https://dvijdhake01.github.io/)
+[![GitHub Pages Deploy](https://github.com/dvijdhake01/dvijdhake01.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/dvijdhake01/dvijdhake01.github.io/actions/workflows/deploy.yml)
+
+> The earlier minimalist portfolio is preserved as [Developer-Portfolio](https://github.com/dvijdhake01/Developer-Portfolio) (Vercel) — this repository hosts the new creative version.
 
 ---
 
@@ -70,7 +74,7 @@ I enjoy transforming classroom concepts into practical applications and strength
 
 | Project | Hosting Platform | Status | Live Website |
 | :--- | :--- | :--- | :--- |
-| 👨‍💻 Developer Portfolio | Vercel | 🟢 Deployed | [Visit Portfolio](https://developer-portfolio-delta-gules.vercel.app/) |
+| 👨‍💻 Creative Developer Portfolio | GitHub Pages | 🟢 Deployed · CI/CD | [Visit Portfolio](https://dvijdhake01.github.io/) |
 | 🌱 CleanStreet | Render | 🟢 Demo | [Live Demo](https://cleanstreet-z6t6.onrender.com/) |
 | 🎵 Music Playlist Manager | Vercel | 🟢 Deployed | [Live Demo](https://music-playlist-manager-eight.vercel.app/) |
 | 🗣️ AI Language Tutor | Vercel + Render | 🟢 Limited Demo | [Live Demo](https://ai-language-tutor-sepia.vercel.app/) |
@@ -218,30 +222,33 @@ A full-stack multilingual learning application combining interactive lessons, tr
 
 ---
 
-### 👨‍💻 Personal Developer Portfolio
+### 👨‍💻 Creative Developer Portfolio
 
-A modern, responsive personal portfolio showcasing my technical skills, projects, Google Cloud achievements and learning journey.
+A handcrafted, editorial-style personal portfolio showcasing my projects, technical skills, Google Cloud achievements and learning journey — now live at [dvijdhake01.github.io](https://dvijdhake01.github.io/).
 
 **Key Features:**
 
-- Premium dark and light themes.
-- Responsive bento grid layouts.
-- Animated hero section.
-- Interactive skills dashboard.
-- Project filtering and case study modals.
-- Google Cloud achievement showcase.
-- Dynamic GitHub statistics.
-- Professional contact section.
-- SEO and accessibility features.
+- Editorial asymmetric hero with a personal greeting and framed profile photograph.
+- Premium project case-study cards with real screenshots and expandable detail modals.
+- Filterable learning journey timeline.
+- Grouped digital toolbox with official brand-coloured technology icons.
+- Google Cloud Arcade Milestone 3 showcase with verified skill badges.
+- Live public GitHub repositories page (search, language filters, skeletons, cached fallbacks).
+- Self-rendered recent public activity chart (public Events API — no token, no backend).
+- Light/dark themes, keyboard accessibility and reduced-motion support.
 
 **Tech Stack:** React, TypeScript, Vite, Tailwind CSS, Framer Motion and Lucide React.
 
 **Development Tools:** Claude Code, VS Code and GitHub.
 
-**Deployment:** Vercel
+**Deployment:** GitHub Pages via GitHub Actions CI/CD (`npm ci` → typecheck → build → publish `dist/`)
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvijdhake01/Developer-Portfolio)
-[![Live Website](https://img.shields.io/badge/Live_Website-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://developer-portfolio-delta-gules.vercel.app/)
+>The previous minimalist portfolio remains available at [Developer-Portfolio](https://github.com/dvijdhake01/Developer-Portfolio) on Vercel.
+
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvijdhake01/dvijdhake01.github.io)
+[![Live Website](https://img.shields.io/badge/Live_Website-6366F1?style=for-the-badge&logo=githubpages&logoColor=white)](https://dvijdhake01.github.io/)
+[![GitHub Pages Deploy](https://github.com/dvijdhake01/dvijdhake01.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/dvijdhake01/dvijdhake01.github.io/actions/workflows/deploy.yml)
+![Stars](https://img.shields.io/github/stars/dvijdhake01/dvijdhake01.github.io?style=for-the-badge&color=yellow)
 ![Stars](https://img.shields.io/github/stars/dvijdhake01/Developer-Portfolio?style=for-the-badge&color=yellow)
 
 ---
@@ -330,7 +337,10 @@ Reached the **third milestone of the Google Cloud Arcade program**, with hands-o
 
 <div align="center">
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=dvijdhake01&theme=github-compact&hide_border=true)](https://github.com/dvijdhake01)
+[![Official Contribution Calendar](https://img.shields.io/badge/Official_Contribution_Calendar-View_on_GitHub-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvijdhake01?tab=overview)
+[![Portfolio Activity](https://img.shields.io/badge/Recent_Public_Activity-Portfolio_Page-22C55E?style=for-the-badge&logo=githubpages&logoColor=white)](https://dvijdhake01.github.io/#/projects)
+
+*The portfolio renders the last 14 days of recent public GitHub activity from the public Events API (public events only — not a complete contribution history, and private contributions are never shown). For the full official calendar, use the GitHub contributions link above. The previous third-party activity-graph embed has been removed.*
 
 </div>
 
@@ -360,8 +370,10 @@ Reached the **third milestone of the Google Cloud Arcade program**, with hands-o
 - [x] Deploy AI Language Tutor using Vercel and Render.
 - [x] Build a personal developer portfolio.
 - [x] Deploy my portfolio on Vercel.
+- [x] Build and launch my creative portfolio on GitHub Pages.
+- [x] Set up GitHub Actions CI/CD for portfolio deployment.
 - [ ] Create a dedicated Google Cloud project repository.
-- [ ] Implement automated testing and CI/CD.
+- [ ] Add an automated test suite.
 - [ ] Contribute to open-source projects.
 - [ ] Participate in hackathons and developer communities.
 - [ ] Secure a software engineering or cloud engineering internship.
@@ -375,7 +387,7 @@ I'm open to internship opportunities, hackathons, collaborative projects and dev
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/My_Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://developer-portfolio-delta-gules.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/My_Portfolio-6366F1?style=for-the-badge&logo=githubpages&logoColor=white)](https://dvijdhake01.github.io/)
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dvijdhake01/)
 
