@@ -75,6 +75,7 @@ I enjoy transforming classroom concepts into practical applications and strength
 | Project | Hosting Platform | Status | Live Website |
 | :--- | :--- | :--- | :--- |
 | 👨‍💻 Creative Developer Portfolio | GitHub Pages | 🟢 Deployed · CI/CD | [Visit Portfolio](https://dvijdhake01.github.io/) |
+| 🎨 CHROMA — Restore the Spirit of Holi | Vercel | 🟢 Deployed · Hackathon Submission | [Play Game](https://chroma-holi.vercel.app/) |
 | 🌱 CleanStreet | Render | 🟢 Demo | [Live Demo](https://cleanstreet-z6t6.onrender.com/) |
 | 🎵 Music Playlist Manager | Vercel | 🟢 Deployed | [Live Demo](https://music-playlist-manager-eight.vercel.app/) |
 | 🗣️ AI Language Tutor | Vercel + Render | 🟢 Limited Demo | [Live Demo](https://ai-language-tutor-sepia.vercel.app/) |
@@ -138,6 +139,32 @@ I enjoy transforming classroom concepts into practical applications and strength
 ---
 
 ## 📂 Featured Projects
+
+### 🎨 CHROMA — Restore the Spirit of Holi
+
+An original single-player 2D browser puzzle game created and submitted on 27 December 2026 for Round 2 of **Coding in Christmas 2K26**, the Festival-Based Game Development Challenge organized by Team Unstop Igniters Club, SRM University-AP.
+
+Players collect and mix gulal pigments to restore rangoli petals, planning their routes and managing moves across five handcrafted levels.
+
+**Key Features:**
+
+- Colour-mixing and route-planning puzzles with exact-pigment gates.
+- Breadth-first search solver for shortest-route hints.
+- Undo, restart, move budgets, star ratings and locally saved progress.
+- Responsive keyboard and touch controls with accessible colour labels.
+- Dependency-free architecture and nine automated tests.
+
+**Tech Stack:** HTML5, CSS3, JavaScript (ES modules), Node.js, Web Audio API and LocalStorage.
+
+**Deployment:** Vercel
+
+**Hackathon Status:** Round 2 project submitted; results pending. AI-assisted development using ChatGPT/Codex, as permitted by the challenge.
+
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dvijdhake01/chroma-holi)
+[![Live Game](https://img.shields.io/badge/Live_Game-22C55E?style=for-the-badge&logo=vercel&logoColor=white)](https://chroma-holi.vercel.app/)
+![Stars](https://img.shields.io/github/stars/dvijdhake01/chroma-holi?style=for-the-badge&color=yellow)
+
+---
 
 ### 🌱 CleanStreet — Smart Waste Reporting Platform
 
@@ -372,6 +399,7 @@ Reached the **third milestone of the Google Cloud Arcade program**, with hands-o
 - [x] Deploy my portfolio on Vercel.
 - [x] Build and launch my creative portfolio on GitHub Pages.
 - [x] Set up GitHub Actions CI/CD for portfolio deployment.
+- [x] Build, test and submit CHROMA for Coding in Christmas 2K26 Round 2.
 - [ ] Create a dedicated Google Cloud project repository.
 - [ ] Add an automated test suite.
 - [ ] Contribute to open-source projects.
